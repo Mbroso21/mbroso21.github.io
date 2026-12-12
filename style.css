@@ -27,7 +27,7 @@ main{padding:3rem 3.5rem 4rem;max-width:50rem}
 h1{font-size:1.8rem;font-weight:600;line-height:1.2;margin:0 0 1.5rem}
 h2{font-size:1.25rem;font-weight:600;margin:2rem 0 1rem}
 .paper{padding:1.3rem 0;border-top:1px solid var(--rule)}
-.paper:first-of-type{border-top:0;padding-top:0}
+.paper:first-of-type,h2+.paper{border-top:0;padding-top:0}
 .title{font-size:1.1rem;font-weight:600;line-height:1.35}
 .meta{color:var(--muted);margin:.2rem 0 .5rem}
 .paper p{margin:.6rem 0}
