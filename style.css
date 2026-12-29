@@ -1,9 +1,13 @@
+@font-face{font-family:"TeX Gyre Pagella";src:url(fonts/texgyrepagella-regular.otf) format("opentype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"TeX Gyre Pagella";src:url(fonts/texgyrepagella-italic.otf) format("opentype");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"TeX Gyre Pagella";src:url(fonts/texgyrepagella-bold.otf) format("opentype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"TeX Gyre Pagella";src:url(fonts/texgyrepagella-bolditalic.otf) format("opentype");font-weight:700;font-style:italic;font-display:swap}
 :root{--bg:#ffffff;--ink:#000000;--muted:#555555;--rule:#d9d9d9;--side:#ffffff;color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000000;--ink:#ffffff;--muted:#a6a6a6;--rule:#333333;--side:#000000;color-scheme:dark}}
 :root[data-theme=dark]{--bg:#000000;--ink:#ffffff;--muted:#a6a6a6;--rule:#333333;--side:#000000;color-scheme:dark}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Mono",Menlo,Consolas,monospace;font-size:.95rem;line-height:1.65}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Palatino,"Palatino Linotype","TeX Gyre Pagella",serif;font-size:1.1rem;line-height:1.65}
 a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:.2em}
 a:hover{text-decoration-thickness:2px}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
@@ -28,7 +32,7 @@ h1{font-size:1.8rem;font-weight:600;line-height:1.2;margin:0 0 1.5rem}
 h2{font-size:1.25rem;font-weight:600;margin:2rem 0 1rem}
 .paper{padding:1.3rem 0;border-top:1px solid var(--rule)}
 .paper:first-of-type,h2+.paper{border-top:0;padding-top:0}
-.title{font-size:1.1rem;font-weight:600;line-height:1.35}
+.title{font-size:1.2rem;font-weight:600;line-height:1.35}
 .meta{color:var(--muted);margin:.2rem 0 .5rem}
 .paper p{margin:.6rem 0}
 .abstract{margin-top:.5rem}
@@ -50,5 +54,5 @@ h2{font-size:1.25rem;font-weight:600;margin:2rem 0 1rem}
  nav ul{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin:0}
  .theme-toggle{margin-top:0}
  main{padding:2rem 1.25rem 3rem}
- body{font-size:.93rem}
+ body{font-size:1.05rem}
 }
